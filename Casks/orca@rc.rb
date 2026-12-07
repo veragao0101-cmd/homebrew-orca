@@ -31,7 +31,7 @@ cask "orca@rc" do
   # waiting for Homebrew metadata churn between frequent release candidates.
   auto_updates true
   conflicts_with cask: "orca"
-  depends_on macos: :big_sur
+  depends_on macos: :monterey
 
   app "Orca.app"
 
